@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f3ed">
+  <meta name="description" content="Product design case studies exploring user workflows and implementation in Soumya Ankireddypalli's independent projects.">
+  <title>Case Studies — Soumya Ankireddypalli</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="portfolio.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="shell navigation" aria-label="Main navigation">
+      <a class="brand" href="index.html" aria-label="Soumya Ankireddypalli, home"><span class="monogram" aria-hidden="true">S<span>.</span></span><span>Soumya<br><span class="brand-last">Ankireddypalli</span></span></a>
+      <div class="nav-links" id="nav-links"><a href="index.html#work">Work</a><a href="index.html#about">About</a><a href="index.html#experience">Experience</a><a href="index.html#contact">Contact</a></div>
+      <div class="nav-actions"><button class="theme-toggle" type="button" aria-label="Switch to dark theme" hidden><span aria-hidden="true">☾</span><span class="theme-text">Dark</span></button><a class="nav-resume" href="Soumya_Ankireddypalli_resume.pdf" target="_blank" rel="noopener">Résumé <span aria-hidden="true">↗</span></a><button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="nav-links" hidden>☰</button></div>
+    </nav>
+  </header>
+  <main id="main" class="shell">
+    <section class="case-intro" aria-labelledby="case-title">
+      <a class="case-link" href="index.html#work">← All projects</a>
+      <h1 id="case-title">Behind the interfaces<span class="accent">.</span></h1>
+      <p>Four independent projects exploring how design decisions become working interfaces. These retrospective case studies describe the workflows I built and what I would validate next; research and testing proposals are not completed user studies.</p>
+      <nav class="case-nav" aria-label="Jump to a case study"><a href="#corpcart">CorpCart</a><a href="#nextshow">NextShow</a><a href="#resumeiq">ResumeIQ</a><a href="#sweety">Sweety</a></nav>
+    </section>
+    <article class="case-study" id="corpcart" aria-labelledby="corpcart-title">
+      <p class="eyebrow">Retail · Shopping experience</p>
+      <h2 id="corpcart-title">CorpCart<span class="accent">.</span></h2>
+      <p class="case-summary">Design goal: make it straightforward to browse a corporate merchandise catalog, evaluate products, save choices and complete a demo checkout.</p>
+      <dl class="case-meta"><div><dt>Role</dt><dd>Independent design &amp; frontend development</dd></div><div><dt>Tools</dt><dd>React, Vite, Context API, React Router</dd></div><div><dt>Deliverable</dt><dd>Responsive storefront and demo checkout</dd></div></dl>
+      <figure class="case-image-grid"><img src="assets/corpcart-notebook.jpg" width="1286" height="729" alt="Black corporate notebook from the CorpCart catalog"><img src="assets/corpcart-shirt.jpg" width="682" height="768" alt="Navy branded T-shirt from the CorpCart catalog"><figcaption>Actual product images from the CorpCart project repository.</figcaption></figure>
+      <div class="case-layout"><div><h3>Problem and user need</h3><p>A shopper needs to find relevant merchandise quickly and understand what they are buying without losing the items they have already selected. The challenge is keeping product discovery and checkout connected, even when there are many products and categories.</p></div><div><h3>Design decisions in the implementation</h3><ul><li><strong>Discoverability:</strong> product search, category filters and sorting give people several ways to narrow a catalog.</li><li><strong>Continuity:</strong> persistent cart and wishlist state retain selections across visits.</li><li><strong>Clear next steps:</strong> product detail pages, quantity controls, price summaries and sign-in-gated checkout provide a structured path.</li><li><strong>Feedback:</strong> empty cart, loading, and error states make system status easier to understand.</li></ul></div></div>
+      <h3 class="flow-heading">Shopping flow</h3>
+      <ol class="case-flow" aria-label="Shopping user flow"><li>Browse &amp; filter</li><li>Inspect product</li><li>Save or add to cart</li><li>Sign in &amp; checkout</li></ol>
+      <div class="case-layout"><div><h3>What I built</h3><p>A responsive React storefront with product browsing, favorites, cart and a local checkout confirmation. Reusable components share patterns for catalog, cart and user feedback.</p></div><div><h3>Scope and limitations</h3><p>The current storefront's sign-in and checkout are client-side demonstrations; they are not evidence of secure production authentication or payment processing. No measured conversion improvements or user-research results are claimed.</p></div></div>
+      <div class="case-next"><h3>How I would validate it next</h3><p>Ask shoppers to locate a product, save it, change quantity and reach checkout on desktop and mobile. Observe errors, abandoned steps and confusion; check keyboard navigation, focus visibility, form feedback and contrast before iterating.</p></div>
+      <div class="case-links"><a class="button primary" href="https://soumyas.vercel.app/" target="_blank" rel="noopener">Open live demo ↗</a><a class="button outline" href="https://github.com/soumya738/CorpCart" target="_blank" rel="noopener">View source ↗</a></div>
+    </article>
+    <article class="case-study" id="nextshow" aria-labelledby="nextshow-title">
+      <p class="eyebrow">Entertainment · Prototyping</p>
+      <h2 id="nextshow-title">NextShow<span class="accent">.</span></h2>
+      <p class="case-summary">Design goal: help people explore movies and events and understand how to continue from discovery to a booking or account action.</p>
+      <dl class="case-meta"><div><dt>Role</dt><dd>Independent interface exploration</dd></div><div><dt>Tools</dt><dd>Figma (foundational), HTML, CSS, JavaScript</dd></div><div><dt>Deliverable</dt><dd>Responsive discovery interface and account flow demo</dd></div></dl>
+      <div class="case-layout"><div><h3>Problem and user need</h3><p>Someone planning an outing needs to discover relevant entertainment, compare basic details and find an obvious next action. The interface should minimize the effort of deciding what's worth exploring.</p></div><div><h3>Design decisions in the implementation</h3><ul><li><strong>Information hierarchy:</strong> featured content introduces the offering, followed by movie and event collections.</li><li><strong>Scannability:</strong> cards group titles, categories and relevant event details.</li><li><strong>Account interaction:</strong> a shared sign-in and registration dialog changes its fields and instructions according to the selected action.</li><li><strong>Responsive layout:</strong> the collections adapt to smaller screens, with light and dark theme options.</li></ul></div></div>
+      <h3 class="flow-heading">Explored user flow</h3><ol class="case-flow" aria-label="Movie and event discovery flow"><li>Explore movies or events</li><li>Scan details</li><li>Choose a booking action</li><li>Sign in or register</li></ol>
+      <div class="case-layout"><div><h3>What I built</h3><p>An entertainment discovery practice project with responsive movie and event sections, offers, theme switching and account dialogs. The initial design exploration included Figma user flows for movie details, booking, sign-in and registration, with interactive prototypes to model navigation before implementation.</p></div><div><h3>Scope and limitations</h3><p>The web implementation is a frontend concept, not a real ticketing platform. Account submission demonstrates validation and does not send details. A complete booking and payment experience is outside the current implementation.</p></div></div>
+      <div class="case-next"><h3>How I would validate it next</h3><p>Use a task-based Figma prototype to test finding an event and understanding account requirements. Observe whether users can distinguish browsing from booking and whether modal focus works with keyboard navigation. Refine the flow before connecting backend services.</p></div>
+      <div class="case-links"><a class="button primary" href="https://www.figma.com/proto/HAwfLN3U5uxlnLNQAXMg5y/Untitled?t=wjHYCI7kExrxkI2A-1&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;page-id=0%3A1&amp;node-id=5-3532&amp;starting-point-node-id=5%3A3532" target="_blank" rel="noopener">Open Figma prototype ↗</a><a class="button outline" href="https://next-show-gold.vercel.app/" target="_blank" rel="noopener">Open live demo ↗</a><a class="button outline" href="https://github.com/soumya738/Bookyourshow" target="_blank" rel="noopener">View source ↗</a></div>
+    </article>
+    <article class="case-study" id="resumeiq" aria-labelledby="resumeiq-title">
+      <p class="eyebrow">Career tools · AI experience</p>
+      <h2 id="resumeiq-title">ResumeIQ<span class="accent">.</span></h2>
+      <p class="case-summary">Design goal: reduce the cognitive effort of comparing a resume with a job description by making the results clear and actionable.</p>
+      <dl class="case-meta"><div><dt>Role</dt><dd>Independent interface design &amp; development</dd></div><div><dt>Tools</dt><dd>HTML, CSS, JavaScript, Gemini API</dd></div><div><dt>Deliverable</dt><dd>Resume matching and optional AI suggestions</dd></div></dl>
+      <div class="case-layout"><div><h3>Problem and user need</h3><p>Job seekers often need to understand how their experience aligns with a role and which parts of their resume might need attention. A long list of keywords or opaque score can be difficult to interpret, so the report needs a clear order and meaningful labels.</p></div><div><h3>Design decisions in the implementation</h3><ul><li><strong>Guided input:</strong> separate resume and job-description areas make each input’s purpose explicit.</li><li><strong>Information hierarchy:</strong> a summary score, skills breakdown, section checks and keyword lists organize different types of feedback.</li><li><strong>Actionable outputs:</strong> missing keywords can be copied; optional Gemini suggestions provide a further way to refine the resume.</li><li><strong>User control:</strong> AI suggestions are opt-in and the interface discloses that inputs are sent to Google when the feature is used.</li></ul></div></div>
+      <h3 class="flow-heading">Analysis flow</h3><ol class="case-flow" aria-label="Resume analysis flow"><li>Paste resume &amp; job description</li><li>Analyze match</li><li>Review scores &amp; keywords</li><li>Refine; optional AI suggestions</li></ol>
+      <div class="case-layout"><div><h3>What I built</h3><p>A web application that structures comparison results into readable sections, with a separate optional Gemini-powered suggestion panel. It demonstrates the relationship between interface clarity and AI-assisted decision-making.</p></div><div><h3>Scope and limitations</h3><p>A match score is a guide, not a verified hiring outcome or a guarantee of ATS compatibility. Suggestions require a user-provided Gemini API key and deserve human review; there are no claimed hiring or accuracy improvements.</p></div></div>
+      <div class="case-next"><h3>How I would validate it next</h3><p>Observe job seekers interpreting a sample report and deciding which edits to make. Test understanding of score limitations and AI data-sharing disclosure, and check error and loading states with keyboard and screen-reader workflows.</p></div>
+      <div class="case-links"><a class="button primary" href="https://resumeiq-tau-eight.vercel.app/" target="_blank" rel="noopener">Open live demo ↗</a><a class="button outline" href="https://github.com/soumya738/resumeIQ" target="_blank" rel="noopener">View source ↗</a></div>
+    </article>
+    <article class="case-study" id="sweety" aria-labelledby="sweety-title">
+      <p class="eyebrow">Digital health · Structured tracking</p>
+      <h2 id="sweety-title">Sweety<span class="accent">.</span></h2>
+      <p class="case-summary">Design goal: make repeated daily blood-glucose recording easier to organize, enter and revisit.</p>
+      <dl class="case-meta"><div><dt>Role</dt><dd>Independent full-stack development</dd></div><div><dt>Tools</dt><dd>React, Express, Prisma, PostgreSQL</dd></div><div><dt>Deliverable</dt><dd>Glucose recording and reporting application</dd></div></dl>
+      <div class="case-layout"><div><h3>Problem and user need</h3><p>People who track glucose throughout the day need a clear record of the time context of each reading and a convenient way to correct entries. A structured, repeatable entry flow helps avoid ambiguity when revisiting the record.</p></div><div><h3>Design decisions in the implementation</h3><ul><li><strong>Structured entry:</strong> categorize readings by date and meal-time slot rather than leaving the context as free text.</li><li><strong>Consistency:</strong> enforce a single reading per user, date and slot in the data model.</li><li><strong>Manageability:</strong> provide create, view, update and delete flows, validation and confirmation feedback.</li><li><strong>Separation:</strong> keep account access distinct from reading management, with a dashboard and report interface.</li></ul></div></div>
+      <h3 class="flow-heading">Reading flow</h3><ol class="case-flow" aria-label="Glucose reading entry flow"><li>Choose a date</li><li>Select meal-time slot</li><li>Enter a reading</li><li>Review or update</li></ol>
+      <div class="case-layout"><div><h3>What I built</h3><p>A React/Vite application with an Express API and PostgreSQL database through Prisma. It supports account sessions and daily reading management; the project repository also includes reading and report-related utilities.</p></div><div><h3>Scope and limitations</h3><p>This is a recording and reporting project, not a diagnostic or treatment tool. No health outcomes, clinical validation or formal usability-study results are claimed.</p></div></div>
+      <div class="case-next"><h3>How I would validate it next</h3><p>Use fictional readings to observe whether participants can enter, locate and correct data for a specific date and meal-time slot. Check form labels, error messages, keyboard interaction and recovery from duplicate-entry attempts, without collecting personal medical information.</p></div>
+      <div class="case-links"><a class="button primary" href="https://drive.google.com/file/d/1FG0tJj6aq_v-YSOjJwPxtF_aiZrBMvjz/view?usp=drive_link" target="_blank" rel="noopener">Watch demonstration ↗</a><a class="button outline" href="https://github.com/soumya738/Sweety" target="_blank" rel="noopener">View source ↗</a><a class="button outline" href="index.html#work">Back to projects ↑</a></div>
+    </article>
+  </main>
+  <footer class="footer shell"><span>© <span id="year">2027</span> Soumya Ankireddypalli</span><a href="index.html#contact">Get in touch ↗</a></footer>
+</body>
+</html>
